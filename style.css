@@ -1,0 +1,59 @@
+body {
+    background: #111;
+}
+
+/* OVERLAY */
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0,0,0,0.4);
+    display: none;
+    backdrop-filter: blur(3px);
+    transition: 0.4s;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    /* GLASS EFFECT */
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    border-right: 2px solid rgba(255,255,255,0.2);
+
+    transform: translateX(-100%);
+    transition: 0.5s ease;
+}
+
+.sidebar.open {
+    transform: translateX(0);
+}
+
+/* TEXT + ICONS */
+.menu-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.menu-list li {
+    color: white;
+    padding: 12px 20px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-list li:hover {
+    background: rgba(255,255,255,0.2);
+    border-radius: 8px;
+}

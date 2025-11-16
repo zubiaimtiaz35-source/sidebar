@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glass Sidebar</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ICONS (YouTube style icons) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+<button class="btn btn-danger d-block ms-auto my-3 me-4" id="openBtn">
+    <i class="bi bi-list"></i> Menu
+</button>
+
+<!-- Overlay -->
+<div id="overlay"></div>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h3 class="text-white ms-3 mt-3">Menu</h3>
+
+    <ul class="menu-list mt-4">
+        <li><i class="bi bi-house-door"></i> Home</li>
+        <li><i class="bi bi-play-circle"></i> Videos</li>
+        <li><i class="bi bi-collection-play"></i> Playlists</li>
+        <li><i class="bi bi-gear"></i> Settings</li>
+        <li><i class="bi bi-info-circle"></i> About</li>
+    </ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
